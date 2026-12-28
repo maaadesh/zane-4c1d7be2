@@ -2,7 +2,7 @@
 
 This is where the Zane app gets its updates from. Zane is a private assistant that lives on its owner's phone.
 
-The app looks into the folder [updates](updates) by itself. It only takes what is signed with its own key, so nobody else can put anything on the phone from here. Nothing about the owner is stored here: what Zane knows stays on the phone.
+The app looks into the folder [updates](updates) by itself. It only takes what is signed with its own key, so nobody else can put anything on the phone from here. Nothing about the owner is stored here. What Zane knows stays on the phone, with one exception that the owner decides on: when they turn on his online brain, what he is asked, what he knows that fits it, and the buttons he sees while he works in an app go to that service over the internet.
 
 ## What lies in `updates`
 
